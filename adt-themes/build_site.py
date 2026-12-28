@@ -43,6 +43,7 @@ os.makedirs(docs)
 shutil.copytree("plugins", os.path.join(docs, "plugins"))
 shutil.copytree("features", os.path.join(docs, "features"))
 shutil.copy("site.xml", docs)
+shutil.copy("index.html", docs)
 open(os.path.join(docs, ".nojekyll"), "w").close()
 
 print("OK")
