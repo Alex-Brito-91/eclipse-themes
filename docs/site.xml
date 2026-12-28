@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <description name="GUI Themes" url="https://alex-brito-91.github.io/eclipse-themes/">
+      Tema GUI Eclipse/ADT
+   </description>
+   <feature url="features/com.brito.gui.theme_1.0.0.jar" id="com.brito.gui.theme" version="1.0.0" os="win32">
+      <category name="brito"/>
+   </feature>
+   <category-def name="brito" label="brito">
+      <description>
+         Temas customizados para Eclipse/ADT
+      </description>
+   </category-def>
+</site>

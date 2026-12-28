@@ -1,0 +1,400 @@
+/* Copyright © 2026 brito. All rights reserved */
+/* Sky Theme - baseado no ADT clássico com fundo azul-céu e campo em destaque amarelo */
+
+@import url("platform:/plugin/org.eclipse.ui.themes/css/e4_default_win.css");
+
+/* ============================================================
+   PALETTE DE CORES (baseado na imagem de referência)
+   ============================================================
+   Fundo geral do editor/tela (azul bem claro):              #E8F0F8
+   Cabeçalhos azul acinzentado (título "Editor ABAP", tool.): #C8D8E8
+   Caixa de grupo azul claro (ex.: "Subobjetos"):             #DCE8F4
+   Borda da caixa de grupo (mais escura):                     #A8C0DC
+   Campo em foco/destaque (ex.: campo Programa):               #F5E8A0
+   Borda do campo em foco (cinza-azulada):                     #8098B0
+   Botões amarelo claro (Criar, Exibir, Modificar):            #F5E8A0
+   Fundo de árvores/tabelas (branco):                          #FFFFFF
+   ============================================================
+   NOTA IMPORTANTE: a barra de título da JANELA (verde-escura, com os
+   botões minimizar/maximizar/fechar) é decoração nativa do Windows
+   (DWM), não um widget SWT - não é controlável via E4 CSS. Para
+   mudar essa cor é preciso ajustar "Configurações > Personalização >
+   Cores" do Windows (cor de destaque), fora do escopo deste tema.
+   ============================================================ */
+
+/* ============================================================
+   CORES DEFINIÇÕES (ColorDefinition) - WORKBENCH
+   ============================================================ */
+
+ColorDefinition#org-eclipse-ui-workbench-SECONDARY_BACKGROUND {
+	color: #E8F0F8;
+	category: '#org-eclipse-ui-presentation-default';
+	label: url('platform:/plugin/org.eclipse.ui.themes?message=SECONDARY_BACKGROUND');
+	editable: false;
+}
+
+/* Abas não selecionadas - gradiente claro -> azul céu */
+ColorDefinition#org-eclipse-ui-workbench-ACTIVE_UNSELECTED_TABS_COLOR_START {
+	color: #F2F7FB;
+	category: '#org-eclipse-ui-presentation-default';
+	label: url('platform:/plugin/org.eclipse.ui.themes?message=ACTIVE_UNSELECTED_TABS_COLOR_START');
+}
+
+ColorDefinition#org-eclipse-ui-workbench-ACTIVE_UNSELECTED_TABS_COLOR_END {
+	color: #E1EBF5;
+	category: '#org-eclipse-ui-presentation-default';
+	label: url('platform:/plugin/org.eclipse.ui.themes?message=ACTIVE_UNSELECTED_TABS_COLOR_END');
+}
+
+/* Abas inativas - mesmo gradiente */
+ColorDefinition#org-eclipse-ui-workbench-INACTIVE_UNSELECTED_TABS_COLOR_START {
+	color: #F2F7FB;
+	category: '#org-eclipse-ui-presentation-default';
+	label: url('platform:/plugin/org.eclipse.ui.themes?message=INACTIVE_UNSELECTED_TABS_COLOR_START');
+}
+
+ColorDefinition#org-eclipse-ui-workbench-INACTIVE_UNSELECTED_TABS_COLOR_END {
+	color: #E1EBF5;
+	category: '#org-eclipse-ui-presentation-default';
+	label: url('platform:/plugin/org.eclipse.ui.themes?message=INACTIVE_UNSELECTED_TABS_COLOR_END');
+}
+
+/* Linha ao redor da aba selecionada */
+ColorDefinition#org-eclipse-ui-workbench-ACTIVE_TAB_OUTLINE_COLOR {
+	color: #A8C0DC;
+	category: '#org-eclipse-ui-presentation-default';
+	label: url('platform:/plugin/org.eclipse.ui.themes?message=ACTIVE_TAB_OUTLINE_COLOR');
+}
+
+/* Fundo da aba ativa - gradiente claro -> azul céu */
+ColorDefinition#org-eclipse-ui-workbench-ACTIVE_TAB_BG_START {
+	color: #DCE8F4;
+	editable: false;
+}
+
+ColorDefinition#org-eclipse-ui-workbench-ACTIVE_TAB_BG_END {
+	color: #A8C0DC;
+	editable: false;
+}
+
+/* Fundo da aba inativa - mesmo gradiente */
+ColorDefinition#org-eclipse-ui-workbench-INACTIVE_TAB_BG_START {
+	color: #F2F7FB;
+	editable: false;
+}
+
+ColorDefinition#org-eclipse-ui-workbench-INACTIVE_TAB_BG_END {
+	color: #C8D8E8;
+	editable: false;
+}
+
+/* ============================================================
+   WIDGETS SWT
+   ============================================================ */
+
+/* Campos de texto, combo, lista */
+Text,
+Combo,
+List,
+CCombo {
+	background-color: #FFFFFF;
+	color: #000000;
+	swt-background-mode: 'force';
+}
+
+/* Campo em foco (ex.: campo "Programa" em destaque amarelo na imagem) */
+Text:focus,
+Combo:focus,
+CCombo:focus {
+	background-color: #F5E8A0;
+	border-color: #8098B0;
+	color: #000000;
+}
+
+/* Texto somente leitura */
+Text[style~='SWT.READ_ONLY'],
+Combo[style~='SWT.READ_ONLY'] {
+	background-color: #E8F0F8;
+	color: #000000;
+}
+
+/* Editor de texto / código (StyledText) */
+StyledText {
+	background-color: #FFFFFF;
+	color: #000000;
+}
+
+/* Área da régua do editor (números de linha, overview ruler) */
+#org-eclipse-ui-editors Canvas {
+	background-color: #F0F0F0;
+	color: #3C78B4;
+}
+
+/* Árvores (Package Explorer, Repository Browser, etc.) - fundo branco */
+Tree {
+	background-color: #FFFFFF;
+	color: #000000;
+}
+
+/* Tabelas - fundo branco */
+Table {
+	background-color: #FFFFFF;
+	color: #000000;
+}
+
+/* Cabeçalho de coluna de tabela */
+Table Column {
+	background-color: #ECECEC;
+	color: #000000;
+}
+
+/* Botões padrão (amarelo claro, como "Criar", "Exibir", "Modificar" na imagem) */
+Button[style~='SWT.PUSH'] {
+	background-color: #DCE8F4;
+	color: #000000;
+	swt-background-mode: 'force';
+}
+
+/* Botão com mouse sobre ele (hover) - azul céu */
+Button[style~='SWT.PUSH']:hover {
+	background-color: #C8D8E8;
+	color: #000000;
+}
+
+Button[style~='SWT.CHECK']:hover,
+Button[style~='SWT.RADIO']:hover,
+Button[style~='SWT.TOGGLE']:hover {
+	background-color: #C8D8E8;
+}
+
+/* Caixas de grupo / painéis (azul claro, como "Subobjetos" na imagem) */
+Group {
+	background-color: #DCE8F4;
+	color: #000000;
+}
+
+/* Labels */
+CLabel {
+	background-color: #E8F0F8;
+	color: #000000;
+}
+
+/* Formulários */
+ScrolledFormText,
+FormText {
+	background-color: #E8F0F8;
+	color: #000000;
+}
+
+/* Container de partes */
+.MPartSashContainer {
+	background-color: #E8F0F8;
+	color: #000000;
+}
+
+CTabItem:hover {
+	background-color: #C8D8E8;
+	color: #000000;
+}
+
+/* Itens selecionados em árvores e tabelas (azul céu, como na imagem) */
+TreeItem:selected,
+TableItem:selected {
+	background-color: #C8D8E8;
+	color: #000000;
+}
+
+/* Item de árvore/tabela com mouse sobre ele (hover) - azul claro */
+TreeItem:hover,
+TableItem:hover {
+	background-color: #DCE8F4;
+	color: #000000;
+}
+
+TreeItem {
+	background-color: #FFFFFF;
+	color: #000000;
+}
+
+TableItem {
+	background-color: #FFFFFF;
+	color: #000000;
+}
+
+/* Linha alternada da tabela */
+TableItem:even {
+	background-color: #F2F7FB;
+}
+
+/* Status bar / heap status */
+HeapStatus {
+	background-color: #E8F0F8;
+	color: #000000;
+}
+
+/* ============================================================
+   TOOLBAR / COOLBAR / SASH
+   ============================================================ */
+
+ToolBar,
+CoolBar {
+	background-color: #E8F0F8;
+	swt-background-mode: 'force';
+}
+
+ToolItem {
+	background-color: #E8F0F8;
+	color: #000000;
+}
+
+/* Botão de toolbar com mouse sobre ele (hover) - azul céu */
+ToolItem:hover,
+ToolItem:selected {
+	background-color: #C8D8E8;
+	color: #000000;
+}
+
+Sash {
+	background-color: #E8F0F8;
+}
+
+/* Links de formulário (Eclipse Forms) com mouse sobre eles */
+ImageHyperlink:hover,
+Hyperlink:hover {
+	color: #3C78B4;
+}
+
+/* ============================================================
+   FORM HEADING (barra de título dos painéis/editores ADT - azul
+   acinzentado, ex.: "Editor ABAP: 1ª tela" na imagem)
+   ============================================================ */
+
+FormHeading,
+FormHeading > ToolBar,
+FormHeading > TitleRegion,
+FormHeading > TitleRegion > Label,
+FormHeading > TitleRegion > ToolBar,
+FormHeading > TitleRegion > StyledText,
+FormHeading LayoutComposite,
+FormHeading ImageHyperlink,
+FormHeading > CLabel {
+	background-color: #C8D8E8;
+	color: #000000;
+	font-weight: bold;
+}
+
+/* ============================================================
+   ABAP DEVELOPMENT TOOLS (ADT) - visualizações específicas
+   ============================================================ */
+
+/* Transport Organizer - árvore */
+#com-sap-adt-tm-ui-tmview Composite Tree {
+	background-color: #FFFFFF;
+	color: #000000;
+}
+
+/* Feed Reader */
+#com-sap-adt-feedreader-ui-FeedsView Composite Tree {
+	background-color: #FFFFFF;
+	color: #000000;
+}
+
+/* ============================================================
+   DRAG AND DROP
+   ============================================================ */
+
+.DragFeedback {
+	background-color: #C8D8E8;
+}
+
+.ModifiedDragFeedback {
+	background-color: #969595;
+}
+
+/* ============================================================
+   BARRA DE TÍTULO E MENU (aproximação - limitado pelo SWT)
+   ============================================================ */
+
+Menu,
+MenuBar {
+	background-color: #E8F0F8;
+	color: #000000;
+}
+
+MenuItem {
+	background-color: #E8F0F8;
+	color: #000000;
+}
+
+/* Item de menu destacado/com mouse sobre ele (hover) - azul céu */
+MenuItem:hover,
+MenuItem:selected {
+	background-color: #C8D8E8;
+	color: #000000;
+}
+
+/* ============================================================
+   FIM DO TEMA SKY
+   ============================================================ */
+
+/* ============================================================
+   TABELAS_TEMA - Problems, Tasks, Search etc.: cabecalho de coluna
+   na cor das abas e corpo branco com borda na cor do tema
+   ============================================================ */
+
+Tree,
+Table {
+	background-color: #FFFFFF;
+	color: #000000;
+	border-color: #A8C0DC;
+	swt-header-background-color: #E1EBF5;
+	swt-header-color: #000000;
+}
+
+Tree TreeColumn,
+Table TableColumn {
+	background-color: #E1EBF5;
+	color: #000000;
+}
+
+ColorDefinition#org-eclipse-ui-workbench-ACTIVE_NOFOCUS_TAB_BG_START {
+	color: #DCE8F4;
+}
+
+ColorDefinition#org-eclipse-ui-workbench-ACTIVE_NOFOCUS_TAB_BG_END {
+	color: #A8C0DC;
+}
+
+/* GUI-TABLE-BORDER */
+Tree,
+Table {
+	border-width: 1px;
+	border-style: solid;
+	border-color: #4D80BB;
+}
+
+Tree TreeColumn,
+Table TableColumn {
+	border-color: #4D80BB;
+}
+
+/* GUI-CLASSIC-TABS */
+.MPartStack {
+	swt-tab-renderer: null;
+	swt-selected-tabs-background: '#org-eclipse-ui-workbench-INACTIVE_TAB_BG_START' '#org-eclipse-ui-workbench-INACTIVE_TAB_BG_END' 100%;
+	swt-simple: false;
+	color: '#org-eclipse-ui-workbench-INACTIVE_TAB_TEXT_COLOR';
+}
+
+.MPartStack.active {
+	swt-selected-tabs-background: '#org-eclipse-ui-workbench-ACTIVE_TAB_BG_START' '#org-eclipse-ui-workbench-ACTIVE_TAB_BG_END' 100%;
+}
+
+.MPartStack.active.noFocus {
+	swt-selected-tabs-background: '#org-eclipse-ui-workbench-ACTIVE_NOFOCUS_TAB_BG_START' '#org-eclipse-ui-workbench-ACTIVE_NOFOCUS_TAB_BG_END' 100%;
+}
+
+CTabFolder.MArea {
+	swt-tab-renderer: null;
+	swt-simple: false;
+}

@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: GUI Themes
+Bundle-SymbolicName: com.brito.gui.theme;singleton:=true
+Bundle-Version: 1.0.0
+Bundle-Vendor: Alex Brito
+Require-Bundle: org.eclipse.ui,
+ org.eclipse.swt,
+ org.eclipse.jface,
+ org.eclipse.e4.ui.css.swt.theme
+Automatic-Module-Name: com.brito.gui.theme

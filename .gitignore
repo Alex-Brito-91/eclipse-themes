@@ -1,0 +1,6 @@
+themes_backup_curved/
+adt-themes/_backup_site/
+adt-themes/plugin.xml.orig
+adt-themes/__pycache__/
+*.pyc
+.axet-code/

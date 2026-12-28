@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         id="com.brito.theme.aqua"
+         name="Aqua Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/aqua/aqua.css"
+            id="com.brito.theme.aqua.theme"
+            label="GUI - Aqua"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.gold"
+         name="Gold Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/gold/gold.css"
+            id="com.brito.theme.gold.theme"
+            label="GUI - Gold"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.ivory"
+         name="Ivory Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/ivory/ivory.css"
+            id="com.brito.theme.ivory.theme"
+            label="GUI - Ivory"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.lavender"
+         name="Lavender Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/lavender/lavender.css"
+            id="com.brito.theme.lavender.theme"
+            label="GUI - Lavender"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.mint"
+         name="Mint Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/mint/mint.css"
+            id="com.brito.theme.mint.theme"
+            label="GUI - Mint"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.orchid"
+         name="Orchid Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/orchid/orchid.css"
+            id="com.brito.theme.orchid.theme"
+            label="GUI - Orchid"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.peach"
+         name="Peach Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/peach/peach.css"
+            id="com.brito.theme.peach.theme"
+            label="GUI - Peach"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.rose"
+         name="Rose Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/rose/rose.css"
+            id="com.brito.theme.rose.theme"
+            label="GUI - Rose"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.sage"
+         name="Sage Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/sage/sage.css"
+            id="com.brito.theme.sage.theme"
+            label="GUI - Sage"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.sand"
+         name="Sand Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/sand/sand.css"
+            id="com.brito.theme.sand.theme"
+            label="GUI - Sand"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.sky"
+         name="Sky Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/sky/sky.css"
+            id="com.brito.theme.sky.theme"
+            label="GUI - Sky"
+            os="win32">
+      </theme>
+   </extension>
+   <extension
+         id="com.brito.theme.slate"
+         name="Slate Theme"
+         point="org.eclipse.e4.ui.css.swt.theme">
+      <theme
+            basestylesheeturi="themes/slate/slate.css"
+            id="com.brito.theme.slate.theme"
+            label="GUI - Slate"
+            os="win32">
+      </theme>
+   </extension>
+</plugin>
