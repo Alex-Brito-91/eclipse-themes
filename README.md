@@ -27,14 +27,17 @@ Dentro de `adt-themes/`:
 ```
 python gen_default.py   # normaliza os CSS, gera plugin.xml e reconstroi o site
 python build_site.py    # so reconstroi o jar e copia o site para ../docs
+python publish_p2.py    # gera content.jar/artifacts.jar em ../docs (usa o Eclipse instalado)
 ```
+
+Sempre rode `publish_p2.py` por ultimo: os metadados guardam a soma de verificacao dos jars.
 
 ## Nova versao
 
 Para o Eclipse oferecer atualizacao, aumente a versao (ex.: `1.0.1`) em
 `feature.xml`, `META-INF/MANIFEST.MF`, `site.xml` e `ID, VER` do `build_site.py`
-(inclusive os nomes dos jars em `site.xml`), rode `python gen_default.py`,
-faca commit e push.
+(inclusive os nomes dos jars em `site.xml`), rode `python gen_default.py` e `python publish_p2.py`,
+faca commit e push. Tambem ajuste `VERSION` no `publish_p2.py`.
 
 ## Publicacao (GitHub Pages)
 
